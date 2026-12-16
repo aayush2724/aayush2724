@@ -10,36 +10,44 @@
   <a href="mailto:aayush2615@gmail.com">Email</a>
 </p>
 
-I’m a B.E. Computer Science & Engineering (AI & ML) student at the National Institute of Engineering, Mysuru (Class of 2028; CGPA: 9.3/10), and President of the OWASP NIE Student Chapter. I build APIs, real-time applications, and AI features, and I like working through how they’ll be tested and deployed.
+I build software for workflows that have to work in practice: freight quotes, code review, and solar planning. I’m studying Computer Science & Engineering (AI & ML) at the National Institute of Engineering, Mysuru (Class of 2028), and lead the OWASP NIE Student Chapter.
 
-## Selected work
 
-<img src="assets/project-channels.svg" width="100%" alt="Animated project channels for Auralis, Beatzy, LeadForge, and DeskGuard" />
+## Current work
 
-### Auralis · Real-time AI sales copilot
-Helps sales reps find answers during conversations, with citations so they can check the source. Reached the Innovac national hackathon grand finale (**top 200 of 8,700+ teams**).
+<img src="assets/project-channels.svg" width="100%" alt="Animated project channels for Translog, Argus, UrjaSetu, and Auralis" />
+
+### Translog · Freight quote automation
+I work on a production system that turns inbound freight requests into quotes for an operator to review. My work spans email intake, quote validation, the operator dashboard, and production improvements to bandwidth usage and session security.
+
+`Python` · `Redis` · `Playwright` · `Railway`
+
+### Argus · Evidence-backed application security
+I’m building a repository auditor that pairs static analysis with an AI reviewer. The reviewer checks scanner findings against source code and records the evidence behind each verdict. I’m using SastBench to measure precision, recall, and cost.
+
+`Python` · `Static analysis` · `LLM evaluation`
+
+### UrjaSetu · Solar planning and electricity tariffs
+I’m building a tariff engine that models slab rates, fixed charges, and surcharges across Indian states. The goal is to make electricity bills and solar savings easier to compare.
+
+`Java` · `Spring Boot` · `PostgreSQL` · `Flyway`
+
+### Auralis · Real-time sales copilot
+Helps sales reps find grounded answers during calls, with citations they can check. Reached the Innovac national hackathon grand finale (**top 200 of 8,700+ teams**).
 
 `FastAPI` · `React` · `PostgreSQL` · `Redis` · `WebSockets`
 
-### Beatzy · Music intelligence
-A full-stack music app that analyzes audio to surface a track’s key and chord progression.
+## More engineering projects
 
-`React` · `Node.js` · `FastAPI` · `PostgreSQL`
-
-### LeadForge · B2B lead discovery
-Built a pipeline for discovering and enriching sales leads. Placed **3rd at ThinkRoot xVertex ’26**, NIT Trichy.
-
-`Python` · `FastAPI`
-
-### DeskGuard · Real-time seat booking
-A library seat booking system with live occupancy and timed holds to prevent seat hoarding.
-
-`React` · `Express` · `PostgreSQL` · `Redis` · `SSE`
+- **AlgoVision:** Step-by-step visualizations for data structures and algorithms.
+- **DeskGuard:** Library seat booking with live occupancy and timed holds.
+- **Vetra:** Edge ML for animal health monitoring. I led the ML work and built a quantized model for on-device inference.
 
 <details>
-<summary><strong>More projects and hackathons</strong></summary>
+<summary><strong>Earlier projects and hackathons</strong></summary>
 
-- **AlgoVision:** Step-by-step visualizations of data structures and algorithms.
+- **Beatzy:** Music analysis for track keys and chord progressions.
+- **LeadForge:** B2B lead discovery and enrichment; placed **3rd at ThinkRoot xVertex ’26**, NIT Trichy.
 - **CertSentinel:** Machine learning for medical certificate fraud detection.
 - **CivicResolve:** A platform for reporting and managing civic issues.
 - **Brisq:** An AI operations platform for Shopify merchants.
@@ -51,13 +59,13 @@ A library seat booking system with live occupancy and timed holds to prevent sea
 ## Leadership & practice
 
 - **OWASP NIE:** Lead the student chapter and have run hands-on Git/GitHub and command-line workshops.
-- **Competitive programming:** 725+ problems solved, primarily in C++, with a focus on graphs, dynamic programming, and data structures. [LeetCode profile](https://leetcode.com/aayush2724).
+- **Competitive programming:** I practice in C++, with a focus on graphs, dynamic programming, and data structures. [LeetCode profile](https://leetcode.com/aayush2724).
 
 ## Toolkit
 
-- **Languages:** Python, JavaScript, C++
-- **Backend & data:** FastAPI, Node.js, Express, PostgreSQL, Redis
-- **Frontend & delivery:** React, Vite, Docker, GitHub Actions
+- **Languages:** Python, Java, JavaScript, C++
+- **Backend & data:** FastAPI, Spring Boot, Node.js, PostgreSQL, Redis
+- **Frontend & delivery:** React, Docker, GitHub Actions, Railway
 
 ## Get in touch
 

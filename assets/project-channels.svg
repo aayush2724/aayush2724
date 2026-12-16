@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 128" role="img" aria-label="Project channels: animated signal packets connect Auralis, Beatzy, LeadForge and DeskGuard">
-<title>Project channels: animated signal packets connect Auralis, Beatzy, LeadForge and DeskGuard</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 128" role="img" aria-label="Project channels: animated signal packets connect Translog, Argus, UrjaSetu and Auralis">
+<title>Project channels: animated signal packets connect Translog, Argus, UrjaSetu and Auralis</title>
 <defs>
   <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1023"/><stop offset="1" stop-color="#1b1633"/></linearGradient>
   <linearGradient id="rim"><stop stop-color="#22d3ee"/><stop offset="0.52" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
@@ -20,18 +20,18 @@ text { font-family:ui-monospace,monospace }
 <path d="M80 64V77" stroke="#67e8f9" opacity=".5"/>
 <rect x="16" y="77" width="128" height="33" rx="7" fill="#11182c" stroke="#454467"/>
 <circle class="motion" cx="80" cy="63" r="5" fill="none" stroke="#67e8f9" opacity=".5"><animate attributeName="r" values="4;11;4" dur="3.6s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.06;.6" dur="3.6s" begin="0s" repeatCount="indefinite"/></circle><circle cx="80" cy="63" r="3.5" fill="#67e8f9"/>
-<text x="80" y="99" fill="#67e8f9" font-size="16" font-weight="700" text-anchor="middle">Auralis</text>
+<text x="80" y="99" fill="#67e8f9" font-size="16" font-weight="700" text-anchor="middle">Translog</text>
 <path d="M260 64V77" stroke="#f9a8d4" opacity=".5"/>
 <rect x="196" y="77" width="128" height="33" rx="7" fill="#11182c" stroke="#454467"/>
 <circle class="motion" cx="260" cy="63" r="5" fill="none" stroke="#f9a8d4" opacity=".5"><animate attributeName="r" values="4;11;4" dur="3.6s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.06;.6" dur="3.6s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="260" cy="63" r="3.5" fill="#f9a8d4"/>
-<text x="260" y="99" fill="#f9a8d4" font-size="16" font-weight="700" text-anchor="middle">Beatzy</text>
+<text x="260" y="99" fill="#f9a8d4" font-size="16" font-weight="700" text-anchor="middle">Argus</text>
 <path d="M440 64V77" stroke="#c4b5fd" opacity=".5"/>
 <rect x="376" y="77" width="128" height="33" rx="7" fill="#11182c" stroke="#454467"/>
 <circle class="motion" cx="440" cy="63" r="5" fill="none" stroke="#c4b5fd" opacity=".5"><animate attributeName="r" values="4;11;4" dur="3.6s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.06;.6" dur="3.6s" begin="1s" repeatCount="indefinite"/></circle><circle cx="440" cy="63" r="3.5" fill="#c4b5fd"/>
-<text x="440" y="99" fill="#c4b5fd" font-size="16" font-weight="700" text-anchor="middle">LeadForge</text>
+<text x="440" y="99" fill="#c4b5fd" font-size="16" font-weight="700" text-anchor="middle">UrjaSetu</text>
 <path d="M620 64V77" stroke="#86efac" opacity=".5"/>
 <rect x="556" y="77" width="128" height="33" rx="7" fill="#11182c" stroke="#454467"/>
 <circle class="motion" cx="620" cy="63" r="5" fill="none" stroke="#86efac" opacity=".5"><animate attributeName="r" values="4;11;4" dur="3.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.06;.6" dur="3.6s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="620" cy="63" r="3.5" fill="#86efac"/>
-<text x="620" y="99" fill="#86efac" font-size="16" font-weight="700" text-anchor="middle">DeskGuard</text>
+<text x="620" y="99" fill="#86efac" font-size="16" font-weight="700" text-anchor="middle">Auralis</text>
 
 </svg>
