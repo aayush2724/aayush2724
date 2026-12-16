@@ -40,19 +40,6 @@ I’m starting with the electricity bill: tariff slabs, fixed charges, and utili
 
 **Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
 
-## From the workbench
-
-**AlgoVision / Why take the longer-looking route?** In this example, reaching B through C costs 3 instead of 4. That one update changes the best route to E. AlgoVision lets students supply their own graph, replay each decision, and inspect the operation count.
-
-<img src="assets/algovision-trace.svg" width="100%" alt="Illustrated Dijkstra trace. The path from A to E goes through C, B, and D, for a total cost of 10." />
-
-<details>
-<summary>Read the trace without animation</summary>
-
-A starts at 0. It reaches C at cost 2, then improves B from 4 to 3. From B the best known cost to D becomes 8. From D it reaches E at cost 10. The final route is **A → C → B → D → E**.
-
-</details>
-
 ## Achievements
 
 - **3rd place · ThinkRoot xVertex ’26, NIT Trichy.** Built LeadForge for B2B lead discovery and enrichment.
@@ -69,6 +56,6 @@ FactorySense AI (HACKFINIX 2026), RoadSoS (National Road Safety Hackathon), Phan
 <details>
 <summary>Watch Field Notes, the cinematic portfolio teaser</summary>
 
-<img src="assets/field-notes-preview.svg" width="100%" alt="Animated filmstrip: a walking character passes the Translog freight desk, Argus audit room, UrjaSetu rooftop, and AlgoVision classroom." />
+<img src="assets/field-notes-preview.svg" width="100%" alt="Animated filmstrip: a walking character passes the Translog freight desk, Argus audit room, and UrjaSetu rooftop." />
 
 </details>
