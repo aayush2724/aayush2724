@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="title">
+<title id="title">Auralis · SALES COACHING</title>
+<defs><linearGradient id="back" x2="1" y2="1"><stop stop-color="#251c20"/><stop offset="1" stop-color="#392930"/></linearGradient><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#edbd93" opacity=".2"/></pattern></defs>
+<style>text{font-family:system-ui,sans-serif}.phase{opacity:0}.phase2{opacity:1}
+@media(prefers-reduced-motion:no-preference){.phase{animation:step 15s linear infinite}.phase0{animation-delay:0s}.phase1{animation-delay:-10s}.phase2{animation-delay:-5s}}
+@keyframes step{0%,30%{opacity:1}33.333%,97%{opacity:0}100%{opacity:1}}</style>
+<rect x="1" y="1" width="958" height="378" rx="14" fill="url(#back)" stroke="#edbd93" stroke-opacity=".55"/>
+<rect x="2" y="2" width="956" height="376" rx="13" fill="url(#dot)"/>
+<text x="43" y="53" fill="#fff0e2" font-size="30" font-weight="650">Auralis</text>
+<text x="917" y="48" text-anchor="end" fill="#edbd93" font-size="15" letter-spacing="2">SALES COACHING</text>
+<path d="M43 69H917" stroke="#edbd93" opacity=".35"/>
+<g class="phase phase0">
+<path d="M49 105H910" stroke="#edbd93" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="7" fill="#edbd93" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#fff0e2" font-weight="700">Question</text><circle cx="479.5" cy="105" r="4" fill="#edbd93" opacity="0.44"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#edbd93" font-weight="400">Find a source</text><circle cx="910" cy="105" r="4" fill="#edbd93" opacity="0.44"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#edbd93" font-weight="400">Coach the rep</text>
+<text x="43" y="169" fill="#fff0e2" font-size="33" font-family="Georgia,serif">A question comes up</text>
+<text x="44" y="213" fill="#fff0e2" opacity=".85" font-size="18">The rep needs an answer without</text><text x="44" y="241" fill="#fff0e2" opacity=".85" font-size="18">breaking the flow of the conversation.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#edbd93" fill-opacity=".12" stroke="#edbd93" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#edbd93">QUESTION RECEIVED</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#251c20" stroke="#edbd93" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#edbd93" font-size="14" letter-spacing="1.4">SALES CONVERSATION</text>
+<path d="M530 174H897" stroke="#edbd93" opacity=".28"/>
+<text x="530" y="202" fill="#fff0e2" font-size="17">Customer: “Can I return it after opening?”</text><text x="530" y="233" fill="#fff0e2" font-size="17">The rep needs the return policy.</text><text x="530" y="264" fill="#edbd93" font-size="17">Context: an opened item</text>
+</g><g class="phase phase1">
+<path d="M49 105H910" stroke="#edbd93" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="4" fill="#edbd93" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#edbd93" font-weight="400">Question</text><circle cx="479.5" cy="105" r="7" fill="#edbd93" opacity="1"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#fff0e2" font-weight="700">Find a source</text><circle cx="910" cy="105" r="4" fill="#edbd93" opacity="0.44"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#edbd93" font-weight="400">Coach the rep</text>
+<text x="43" y="169" fill="#fff0e2" font-size="33" font-family="Georgia,serif">Find the relevant policy</text>
+<text x="44" y="213" fill="#fff0e2" opacity=".85" font-size="18">Auralis retrieves a passage that</text><text x="44" y="241" fill="#fff0e2" opacity=".85" font-size="18">addresses the question.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#edbd93" fill-opacity=".12" stroke="#edbd93" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#edbd93">SOURCE FOUND</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#251c20" stroke="#edbd93" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#edbd93" font-size="14" letter-spacing="1.4">DEMO RETURN POLICY</text>
+<path d="M530 174H897" stroke="#edbd93" opacity=".28"/>
+<text x="530" y="202" fill="#fff0e2" font-size="17">Section: Opened items</text><text x="530" y="233" fill="#fff0e2" font-size="17">Opened items can be returned</text><text x="530" y="264" fill="#edbd93" font-size="17">within 30 days with a receipt.</text>
+</g><g class="phase phase2">
+<path d="M49 105H910" stroke="#edbd93" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="4" fill="#edbd93" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#edbd93" font-weight="400">Question</text><circle cx="479.5" cy="105" r="4" fill="#edbd93" opacity="1"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#edbd93" font-weight="400">Find a source</text><circle cx="910" cy="105" r="7" fill="#edbd93" opacity="1"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#fff0e2" font-weight="700">Coach the rep</text>
+<text x="43" y="169" fill="#fff0e2" font-size="33" font-family="Georgia,serif">Give a reply with a citation</text>
+<text x="44" y="213" fill="#fff0e2" opacity=".85" font-size="18">The rep can check the source</text><text x="44" y="241" fill="#fff0e2" opacity=".85" font-size="18">before relaying the answer.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#edbd93" fill-opacity=".12" stroke="#edbd93" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#edbd93">CITED SUGGESTION</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#251c20" stroke="#edbd93" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#edbd93" font-size="14" letter-spacing="1.4">SUGGESTED REPLY</text>
+<path d="M530 174H897" stroke="#edbd93" opacity=".28"/>
+<text x="530" y="202" fill="#fff0e2" font-size="17">“Yes, within 30 days if you</text><text x="530" y="233" fill="#fff0e2" font-size="17">still have the receipt.”</text><text x="530" y="264" fill="#edbd93" font-size="17">Source: Demo return policy · Opened items</text>
+</g>
+<path d="M43 342H917" stroke="#edbd93" opacity=".4"/>
+<text x="43" y="365" fill="#edbd93" font-size="14" letter-spacing="1.1">ILLUSTRATIVE EXAMPLE · FICTIONAL DATA</text>
+</svg>

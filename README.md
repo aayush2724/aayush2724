@@ -6,9 +6,11 @@ I work on backend systems, applied AI, and tools that make hard things easier to
 
 **NIE, Mysuru ’28** · CSE (AI & ML) · OWASP NIE Student Chapter President
 
-[Translog](#featured-project) · [Selected work](#selected-work) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
+[Translog](#translog--from-inbox-to-quote) · [Argus](#argus--from-scanner-warning-to-evidence) · [Auralis](#auralis--from-sales-question-to-a-cited-reply) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
 
-## Featured project
+<a name="featured-project"></a>
+
+## Featured projects
 
 ### Translog · From inbox to quote
 
@@ -18,16 +20,23 @@ A freight request comes in by email. Translog reads the shipment details, drafts
 
 **What I shipped:** The desk now transfers less repeat data on dashboard reads. I also worked on revoking sessions when operators are removed, so an open tab can’t keep using the desk after access is withdrawn.
 
+### Argus · From scanner warning to evidence
+
+Most scanner output is a starting point. I’m building Argus to check findings against the code and record which evidence supports each verdict. SastBench is the evaluation set; accuracy claims will come after measurement.
+
+<img src="assets/argus-walkthrough.svg" width="100%" alt="Fictional Argus example: a scanner reports a missing timeout, the reviewer finds a timeout configured on the shared client, and the report marks the warning a false positive with evidence." />
+
+### Auralis · From sales question to a cited reply
+
+Auralis is a real-time sales copilot that retrieves relevant material and gives the rep a reply they can check against the source. It reached the **Innovahac grand finale**.
+
+<img src="assets/auralis-walkthrough.svg" width="100%" alt="Fictional Auralis example: a sales rep gets a return question, Auralis finds the relevant example policy, and the suggested answer cites it." />
+
 ## Selected work
 
-### Argus · What makes a warning worth acting on?
-I’m building a reviewer that checks static-analysis findings against the code and records the evidence for each decision. SastBench is the evaluation set; I’m not claiming accuracy before measuring it.
-
 ### UrjaSetu · What changes the solar estimate?
-I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
 
-### Auralis · An answer with a source
-A sales copilot that retrieves relevant material and cites it during a conversation. The project reached the **Innovahac grand finale**.
+I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
 
 **Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
 

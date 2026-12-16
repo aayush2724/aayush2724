@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="title">
+<title id="title">Argus · EVIDENCE REVIEW</title>
+<defs><linearGradient id="back" x2="1" y2="1"><stop stop-color="#19232f"/><stop offset="1" stop-color="#25293b"/></linearGradient><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="#c0bdf0" opacity=".2"/></pattern></defs>
+<style>text{font-family:system-ui,sans-serif}.phase{opacity:0}.phase2{opacity:1}
+@media(prefers-reduced-motion:no-preference){.phase{animation:step 15s linear infinite}.phase0{animation-delay:0s}.phase1{animation-delay:-10s}.phase2{animation-delay:-5s}}
+@keyframes step{0%,30%{opacity:1}33.333%,97%{opacity:0}100%{opacity:1}}</style>
+<rect x="1" y="1" width="958" height="378" rx="14" fill="url(#back)" stroke="#c0bdf0" stroke-opacity=".55"/>
+<rect x="2" y="2" width="956" height="376" rx="13" fill="url(#dot)"/>
+<text x="43" y="53" fill="#f3effb" font-size="30" font-weight="650">Argus</text>
+<text x="917" y="48" text-anchor="end" fill="#c0bdf0" font-size="15" letter-spacing="2">EVIDENCE REVIEW</text>
+<path d="M43 69H917" stroke="#c0bdf0" opacity=".35"/>
+<g class="phase phase0">
+<path d="M49 105H910" stroke="#c0bdf0" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="7" fill="#c0bdf0" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#f3effb" font-weight="700">Finding</text><circle cx="479.5" cy="105" r="4" fill="#c0bdf0" opacity="0.44"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#c0bdf0" font-weight="400">Evidence</text><circle cx="910" cy="105" r="4" fill="#c0bdf0" opacity="0.44"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#c0bdf0" font-weight="400">Verdict</text>
+<text x="43" y="169" fill="#f3effb" font-size="33" font-family="Georgia,serif">A scanner flags a warning</text>
+<text x="44" y="213" fill="#f3effb" opacity=".85" font-size="18">Static analysis starts the review.</text><text x="44" y="241" fill="#f3effb" opacity=".85" font-size="18">It doesn’t establish the verdict.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#c0bdf0" fill-opacity=".12" stroke="#c0bdf0" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#c0bdf0">AWAITING REVIEW</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#19232f" stroke="#c0bdf0" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#c0bdf0" font-size="14" letter-spacing="1.4">SCANNER REPORT</text>
+<path d="M530 174H897" stroke="#c0bdf0" opacity=".28"/>
+<text x="530" y="202" fill="#f3effb" font-size="17">Example: missing request timeout</text><text x="530" y="233" fill="#f3effb" font-size="17">Location: example_client.py</text><text x="530" y="264" fill="#c0bdf0" font-size="17">Status: unverified</text>
+</g><g class="phase phase1">
+<path d="M49 105H910" stroke="#c0bdf0" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="4" fill="#c0bdf0" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#c0bdf0" font-weight="400">Finding</text><circle cx="479.5" cy="105" r="7" fill="#c0bdf0" opacity="1"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#f3effb" font-weight="700">Evidence</text><circle cx="910" cy="105" r="4" fill="#c0bdf0" opacity="0.44"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#c0bdf0" font-weight="400">Verdict</text>
+<text x="43" y="169" fill="#f3effb" font-size="33" font-family="Georgia,serif">Follow the call</text>
+<text x="44" y="213" fill="#f3effb" opacity=".85" font-size="18">The reviewer checks which client</text><text x="44" y="241" fill="#f3effb" opacity=".85" font-size="18">the code actually uses.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#c0bdf0" fill-opacity=".12" stroke="#c0bdf0" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#c0bdf0">SOURCE CHECK</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#19232f" stroke="#c0bdf0" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#c0bdf0" font-size="14" letter-spacing="1.4">SOURCE EVIDENCE</text>
+<path d="M530 174H897" stroke="#c0bdf0" opacity=".28"/>
+<text x="530" y="202" fill="#f3effb" font-size="17">The call uses a shared client.</text><text x="530" y="233" fill="#f3effb" font-size="17">That client sets a five-second timeout.</text><text x="530" y="264" fill="#c0bdf0" font-size="17">Evidence: client setup + call site</text>
+</g><g class="phase phase2">
+<path d="M49 105H910" stroke="#c0bdf0" opacity=".24" stroke-width="2"/>
+<circle cx="49" cy="105" r="4" fill="#c0bdf0" opacity="1"/><text x="49" y="88" text-anchor="start" font-size="15" fill="#c0bdf0" font-weight="400">Finding</text><circle cx="479.5" cy="105" r="4" fill="#c0bdf0" opacity="1"/><text x="479.5" y="88" text-anchor="middle" font-size="15" fill="#c0bdf0" font-weight="400">Evidence</text><circle cx="910" cy="105" r="7" fill="#c0bdf0" opacity="1"/><text x="910" y="88" text-anchor="end" font-size="15" fill="#f3effb" font-weight="700">Verdict</text>
+<text x="43" y="169" fill="#f3effb" font-size="33" font-family="Georgia,serif">Show why it doesn’t hold up</text>
+<text x="44" y="213" fill="#f3effb" opacity=".85" font-size="18">The report records the reasoning</text><text x="44" y="241" fill="#f3effb" opacity=".85" font-size="18">and points back to the code.</text>
+<rect x="43" y="288" width="239" height="32" rx="6" fill="#c0bdf0" fill-opacity=".12" stroke="#c0bdf0" stroke-opacity=".65"/>
+<text x="55" y="310" font-size="14" font-weight="650" letter-spacing="1" fill="#c0bdf0">FALSE POSITIVE</text>
+<rect x="510" y="134" width="407" height="190" rx="12" fill="#19232f" stroke="#c0bdf0" stroke-opacity=".42"/>
+<text x="530" y="162" fill="#c0bdf0" font-size="14" letter-spacing="1.4">REVIEW RECORD</text>
+<path d="M530 174H897" stroke="#c0bdf0" opacity=".28"/>
+<text x="530" y="202" fill="#f3effb" font-size="17">Claim: no timeout</text><text x="530" y="233" fill="#f3effb" font-size="17">Evidence: configured timeout applies</text><text x="530" y="264" fill="#c0bdf0" font-size="17">Verdict: false positive</text>
+</g>
+<path d="M43 342H917" stroke="#c0bdf0" opacity=".4"/>
+<text x="43" y="365" fill="#c0bdf0" font-size="14" letter-spacing="1.1">ILLUSTRATIVE EXAMPLE · FICTIONAL DATA</text>
+</svg>
