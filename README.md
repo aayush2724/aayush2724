@@ -49,7 +49,11 @@ I’m starting with the electricity bill: tariff slabs, fixed charges, and utili
 <details>
 <summary>More hackathon projects</summary>
 
-FactorySense AI (HACKFINIX 2026), RoadSoS (National Road Safety Hackathon), Phantom Memory (Samsung ennovateX AX), ProvenanceChain, and the government scheme discovery project (DSU DEVHACK 3.0).
+- **FactorySense AI** (HACKFINIX 2026)
+- **RoadSoS** (National Road Safety Hackathon)
+- **Phantom Memory** (Samsung ennovateX AX)
+- **ProvenanceChain**
+- **Government scheme discovery project** (DSU DEVHACK 3.0)
 
 </details>
 
