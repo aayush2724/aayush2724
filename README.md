@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=60&lines=Building+full-stack+systems+end-to-end;REST+APIs+%2B+React+UIs+%2B+AI+pipelines;President%2C+OWASP+NIE+Student+Chapter;Open+to+remote+internships+%26+freelance)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=60&lines=Backend+engineering+%26+applied+AI;Building+Translog%2C+Argus+%26+Auralis;President%2C+OWASP+NIE+Student+Chapter)](https://git.io/typing-svg)
 
 <br/>
 
@@ -17,34 +17,63 @@
 
 ### 👋 About Me
 
-- 🎓 3rd-year B.E. CSE (AI & ML) student, NIE Mysore — CGPA 9.3/10
-- 🛡️ President, **OWASP NIE Student Chapter**
-- 🔨 Currently building **Beatzy** — a music intelligence SaaS with real-time audio fingerprinting
-- 🤖 Recently shipped **Auralis**, an AI sales bot that reached the top 200/8,700+ teams at Innovac
-- 🏆 **LeadForge** (AI B2B lead pipeline) placed 3rd at ThinkRoot xVertex '26, an NIT Trichy hackathon
-- ⚡ I believe in **building fast and shipping faster**
-- 🧠 Always exploring new codebases, fresh project ideas, and AI-native tools
-- 📫 Open to remote internships, freelance work, and interesting collaborations
-- 🌐 Portfolio: [aayush-2724.vercel.app](https://aayush-2724.vercel.app)
+- 🎓 B.E. Computer Science & Engineering (AI & ML), NIE Mysuru ’28
+- 🛡️ President, **OWASP NIE Student Chapter**. I’ve run hands-on Git, GitHub, and command-line workshops.
+- 🔨 I work on backend systems and applied AI, from freight quoting to tools that help developers review scanner findings.
+- 📫 Open to remote internships and collaborations.
+
+<br/>
+
+### 🚀 Featured Projects
+
+<details open>
+<summary><b>📦 Translog — Freight quoting automation</b></summary>
+
+Turns shipment emails into quotes for an operator to review. It asks for missing details before comparing rates. I worked on reducing repeat dashboard data transfers and revoking sessions when operators lose access.
+
+`Python` `Redis` `Playwright`
+
+</details>
+
+<details>
+<summary><b>🛡️ Argus — AppSec finding review</b></summary>
+
+I’m building a tool that checks static-analysis warnings against the repository and records the code evidence behind each verdict. I’m using SastBench to evaluate it.
+
+`Python` `Static analysis` `LLM-assisted review`
+
+</details>
+
+<details>
+<summary><b>🤖 Auralis — Real-time sales copilot</b></summary>
+
+Retrieves relevant material during a sales conversation and suggests a reply with a source the rep can check. Auralis reached the Innovahac grand finale.
+
+`React` `FastAPI` `PostgreSQL` `Redis` `WebSockets` `FAISS`
+
+</details>
+
+<details>
+<summary><b>🧰 More projects</b></summary>
+
+- **UrjaSetu:** Rooftop solar planning using local electricity tariffs. `Java` `Spring Boot`
+- **Vetra:** Animal health monitoring with a 12.2 KB on-device model. `TensorFlow Lite`
+- **DeskGuard:** Library seat booking with QR check-ins and expiring holds. `React` `Node.js` `Redis`
+- **Beatzy:** Track key and chord analysis. `React` `Node.js` `FastAPI`
+
+</details>
 
 <br/>
 
 ### 🏆 Hackathons & Achievements
 
 - 🥉 **LeadForge / P95.AI Lead Engine** — 3rd place, ThinkRoot xVertex '26 (NIT Trichy)
-- 🤖 **Auralis** — Top 200 of 8,700+ teams, Innovac hackathon grand finale
+- 🤖 **Auralis** — Top 200 of 8,700+ teams, Innovahac grand finale
 - ⚙️ **FactorySense AI** — HACKFINIX 2026
 - 🛣️ **RoadSoS** — National Road Safety Hackathon 2026
 - 📱 **Phantom Memory** — Samsung ennovateX AX Hackathon
 - ⛓️ **ProvenanceChain** — blockchain hackathon
-- 🚧 Building an agentic AI system for government scheme discovery at **DSU DEVHACK 3.0** (Sept 2026)
-
-<br/>
-
-### 🧮 Competitive Programming
-
-- 725+ problems solved across graphs, DP, and advanced data structures — primarily in C++
-- Active on LeetCode Weekly Contests — see live stats on [LeetCode](https://leetcode.com/aayush2724)
+- 🏛️ **Government scheme discovery project** — DSU DEVHACK 3.0
 
 <br/>
 
@@ -54,9 +83,9 @@
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,threejs&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,bun,express,flask,fastapi&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,spring&theme=dark" />
 <br/>
-<img src="https://skillicons.dev/icons?i=python,postgres,mongodb,mysql,redis&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,postgres,mongodb,mysql,redis&theme=dark" />
 <br/>
 <img src="https://skillicons.dev/icons?i=cpp,docker,git,vercel,render&theme=dark" />
 
@@ -78,100 +107,6 @@
 <img src="https://img.shields.io/badge/OpenRouter-38BDF8?style=for-the-badge&logo=openai&logoColor=white" />
 
 </div>
-
-<br/>
-
-### 🚀 Featured Projects
-
-<details open>
-<summary><b>🎵 Beatzy — Music Intelligence SaaS</b></summary>
-<br/>
-
-Full-stack platform that extracts chord progressions and key from any searched song. Currently building a webcam hand-tracking feature so you can play chords in the air, no instrument needed.
-
-`React` `Node.js` `FastAPI` `AWS` `BullMQ` `PostgreSQL`
-
-</details>
-
-<details>
-<summary><b>🤖 Auralis — AI Sales Intelligence Bot</b></summary>
-<br/>
-
-An AI-driven sales bot built on LangGraph agents with a full CI/CD pipeline. Reached the top 200 of 8,700+ teams at the Innovac hackathon grand finale.
-
-`LangGraph` `FastAPI` `PostgreSQL` `Redis` `Gemini` `Docker`
-
-</details>
-
-<details>
-<summary><b>🛡️ CertSentinel — Medical Certificate Fraud Detection</b></summary>
-<br/>
-
-A modernized fraud-detection system with a machine learning classifier and an immersive 3D frontend.
-
-`Flask` `React/Vite` `PostgreSQL` `scikit-learn` `Celery` `Redis` `React Three Fiber`
-
-</details>
-
-<details>
-<summary><b>🏙️ CivicResolve — Civic Issue Reporting Platform</b></summary>
-<br/>
-
-A citizen complaint platform, revamped with immersive scroll animations and a custom visual identity.
-
-`React/Vite` `Node.js` `MySQL` `Three.js` `GSAP`
-
-</details>
-
-<details>
-<summary><b>🛍️ Brisq — E-commerce AI Ops Platform for Shopify</b></summary>
-<br/>
-
-Formerly Shiftora — audited and migrated to a MERN-based architecture for Shopify store operators.
-
-`MongoDB` `Express` `React` `Node.js`
-
-</details>
-
-<details>
-<summary><b>📈 LeadForge (P95.AI Lead Engine) — AI B2B Lead Pipeline</b></summary>
-<br/>
-
-An AI-driven B2B lead generation and enrichment pipeline. Placed 3rd at ThinkRoot xVertex '26, an NIT Trichy hackathon.
-
-`AI/ML` `Python` `FastAPI`
-
-</details>
-
-<details>
-<summary><b>📚 DeskGuard — Library Seat Booking & Anti-Hoarding System</b></summary>
-<br/>
-
-A real-time library seat booking system designed to prevent seat hoarding, with live occupancy updates and a 3D visual layer.
-
-`React` `Node.js/Express` `PostgreSQL` `Redis` `SSE` `Three.js`
-
-</details>
-
-<details>
-<summary><b>🧘 MindFlow — Student Wellness Platform</b></summary>
-<br/>
-
-A hackathon-built wellness platform for students, with AI-assisted check-ins and an animated, immersive interface.
-
-`React 19` `Firebase` `Framer Motion` `Three.js` `Node.js/Express` `Gemini API`
-
-</details>
-
-<details>
-<summary><b>📊 AlgoVision — DSA Visualizer</b></summary>
-<br/>
-
-A data-structures-and-algorithms visualizer with cinematic Three.js scenes for step-by-step animation.
-
-`Three.js` `FastAPI` `JavaScript`
-
-</details>
 
 <br/>
 
