@@ -2,11 +2,9 @@
 
 # Aayush Kumar
 
-I work on backend systems, applied AI, and tools that make hard things easier to see.
+Backend engineering & applied AI · CSE (AI & ML), NIE Mysuru ’28
 
-**NIE, Mysuru ’28** · CSE (AI & ML) · OWASP NIE Student Chapter President
-
-[Translog](#translog--from-inbox-to-quote) · [Argus](#argus--from-scanner-warning-to-evidence) · [Auralis](#auralis--from-sales-question-to-a-cited-reply) · [Tech stack](#tech-stack) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
+[Work](#featured-projects) · [Stack](#tech-stack) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/)
 
 <a name="featured-project"></a>
 
@@ -14,45 +12,59 @@ I work on backend systems, applied AI, and tools that make hard things easier to
 
 ### Translog · From inbox to quote
 
-A freight request comes in by email. Translog reads the shipment details, drafts a follow-up if anything is missing, then compares rates. An operator approves the quote before it goes out.
+A freight quoting workflow that reads shipment emails, asks for missing details, and compares rates for an operator to approve. I reduced repeat dashboard data transfers and worked on revoking sessions when operators lose access.
+
+<details>
+<summary>Watch the quote workflow</summary>
 
 <img src="assets/translog-workflow.svg" width="100%" alt="Illustrated Translog workflow: a freight email arrives, missing dimensions are flagged, rates are compared, and the quote waits for operator approval." />
 
-**What I shipped:** The desk now transfers less repeat data on dashboard reads. I also worked on revoking sessions when operators are removed, so an open tab can’t keep using the desk after access is withdrawn.
+</details>
 
 ### Argus · From scanner warning to evidence
 
-Most scanner output is a starting point. I’m building Argus to check findings against the code and record which evidence supports each verdict. SastBench is the evaluation set; accuracy claims will come after measurement.
+I’m building an AppSec auditor that checks scanner findings against the code and shows the evidence for each verdict. I’m using SastBench to evaluate it.
+
+<details>
+<summary>Watch a finding get reviewed</summary>
 
 <img src="assets/argus-walkthrough.svg" width="100%" alt="Fictional Argus example: a scanner reports a missing timeout, the reviewer finds a timeout configured on the shared client, and the report marks the warning a false positive with evidence." />
 
+</details>
+
 ### Auralis · From sales question to a cited reply
 
-Auralis is a real-time sales copilot that retrieves relevant material and gives the rep a reply they can check against the source. It reached the **Innovahac grand finale**.
+A real-time sales copilot that finds the relevant source and cites it in a suggested reply.
+
+<details>
+<summary>Watch a reply take shape</summary>
 
 <img src="assets/auralis-walkthrough.svg" width="100%" alt="Fictional Auralis example: a sales rep gets a return question, Auralis finds the relevant example policy, and the suggested answer cites it." />
 
-## Selected work
+</details>
 
-### UrjaSetu · What changes the solar estimate?
+<details>
+<summary>Other projects</summary>
 
-I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
+- **UrjaSetu:** Rooftop solar planning that accounts for local electricity tariffs.
+- **DeskGuard:** Library seat booking with QR check-ins and expiring holds.
+- **Vetra:** Animal health monitoring with a 12.2 KB on-device model.
+- **Beatzy:** Track key and chord analysis.
 
-**Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
+</details>
 
 ## Tech stack
 
-- **Backend:** Python, FastAPI, Node.js, Express, Java, Spring Boot
-- **Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS
-- **Data & real-time:** PostgreSQL, Redis, WebSockets
-- **Applied AI:** LLM APIs, retrieval-augmented generation (RAG), FAISS
-- **Infrastructure & testing:** Docker, Linux, GitHub Actions, pytest, Playwright, Railway, Vercel
+**Backend:** Python, FastAPI, Node.js, Express, Java, Spring Boot  
+**Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS  
+**Data & AI:** PostgreSQL, Redis, WebSockets, LLM APIs, RAG, FAISS  
+**Infrastructure & testing:** Docker, Linux, GitHub Actions, pytest, Playwright, Railway, Vercel
 
 ## Achievements
 
-- **3rd place · ThinkRoot xVertex ’26, NIT Trichy.** Built LeadForge for B2B lead discovery and enrichment.
-- **Grand finalist · Innovahac.** Auralis reached the top 200 of 8,700+ teams.
-- **President · OWASP NIE Student Chapter.** Led the chapter and ran hands-on Git, GitHub, and command-line workshops.
+- **LeadForge:** 3rd place at ThinkRoot xVertex ’26, NIT Trichy.
+- **Auralis:** Innovahac grand finalist, top 200 of 8,700+ teams.
+- **OWASP NIE Student Chapter:** President; ran hands-on Git, GitHub, and CLI workshops.
 
 <details>
 <summary>More hackathon projects</summary>
@@ -65,9 +77,4 @@ I’m starting with the electricity bill: tariff slabs, fixed charges, and utili
 
 </details>
 
-<details>
-<summary>Watch Field Notes, the cinematic portfolio teaser</summary>
-
-<img src="assets/field-notes-preview.svg" width="100%" alt="Animated filmstrip: a walking character passes the Translog freight desk, Argus audit room, and UrjaSetu rooftop." />
-
-</details>
+[LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com) · [Field Notes teaser](assets/field-notes-preview.svg)
