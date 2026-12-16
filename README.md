@@ -1,5 +1,12 @@
 <img src="assets/banner.png" width="100%" alt="Pixel-art night desk setup banner" />
 
+<details>
+<summary>Play the animated banner</summary>
+
+<img src="assets/night-shift.svg" width="100%" alt="Night Shift: the same desk with window rain, coffee steam, a pulsing lava lamp, and a sleeping cat." />
+
+</details>
+
 <div align="center">
 
 <h1>Aayush Kumar</h1>
