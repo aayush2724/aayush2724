@@ -95,10 +95,21 @@ Retrieves relevant material during a sales conversation and suggests a reply wit
 
 ### 💻 Tech Stack
 
-- **Backend:** `Python` `FastAPI` `Node.js` `Express` `Java` `Spring Boot`
-- **Frontend:** `React` `Next.js` `TypeScript` `Vite` `Tailwind CSS`
-- **Data & AI:** `PostgreSQL` `Redis` `WebSockets` `RAG` `FAISS`
-- **Build & test:** `Docker` `GitHub Actions` `pytest` `Playwright` `Railway` `Vercel`
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java,spring&amp;theme=dark" height="30" alt="Python, FastAPI, Node.js, Java, Spring Boot" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts&amp;theme=dark" height="30" alt="React, Next.js, TypeScript" />
+
+**Data**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" height="30" alt="PostgreSQL, Redis" />
+
+**DevOps**
+
+<img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,vercel&amp;theme=dark" height="30" alt="Git, GitHub Actions, Docker, Linux, Vercel" />
 
 ### ⚡ GitHub Activity
 
