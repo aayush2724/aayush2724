@@ -6,7 +6,30 @@ I work on backend systems, applied AI, and tools that make hard things easier to
 
 **NIE, Mysuru ’28** · CSE (AI & ML) · OWASP NIE Student Chapter President
 
-[Selected work](#selected-work) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
+[Translog](#featured-project) · [Selected work](#selected-work) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
+
+## Featured project
+
+### Translog · From inbox to quote
+
+A freight request comes in by email. Translog reads the shipment details, drafts a follow-up if anything is missing, then compares rates. An operator approves the quote before it goes out.
+
+<img src="assets/translog-workflow.svg" width="100%" alt="Illustrated Translog workflow: a freight email arrives, missing dimensions are flagged, rates are compared, and the quote waits for operator approval." />
+
+**What I shipped:** The desk now transfers less repeat data on dashboard reads. I also worked on revoking sessions when operators are removed, so an open tab can’t keep using the desk after access is withdrawn.
+
+## Selected work
+
+### Argus · What makes a warning worth acting on?
+I’m building a reviewer that checks static-analysis findings against the code and records the evidence for each decision. SastBench is the evaluation set; I’m not claiming accuracy before measuring it.
+
+### UrjaSetu · What changes the solar estimate?
+I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
+
+### Auralis · An answer with a source
+A sales copilot that retrieves relevant material and cites it during a conversation. The project reached the **Innovahac grand finale**.
+
+**Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
 
 ## From the workbench
 
@@ -20,22 +43,6 @@ I work on backend systems, applied AI, and tools that make hard things easier to
 A starts at 0. It reaches C at cost 2, then improves B from 4 to 3. From B the best known cost to D becomes 8. From D it reaches E at cost 10. The final route is **A → C → B → D → E**.
 
 </details>
-
-## Selected work
-
-### Translog · From inbox to quote
-A freight request starts as an email and ends with an operator reviewing available rates. My recent work reduced what the dashboard has to transfer on repeat reads and revoked sessions when an operator was removed.
-
-### Argus · What makes a warning worth acting on?
-I’m building a reviewer that checks static-analysis findings against the code and records the evidence for each decision. SastBench is the evaluation set; I’m not claiming accuracy before measuring it.
-
-### UrjaSetu · What changes the solar estimate?
-I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
-
-### Auralis · An answer with a source
-A sales copilot that retrieves relevant material and cites it during a conversation. The project reached the **Innovahac grand finale**.
-
-**Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
 
 ## Achievements
 
