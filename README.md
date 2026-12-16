@@ -12,7 +12,7 @@
 
 ### 👋 About Me
 
-- 🎓 B.E. Computer Science & Engineering (AI & ML), NIE Mysuru ’28
+- 🎓 B.E. Computer Science & Engineering (AI & ML), NIE Mysuru ’28 · CGPA 9.3/10
 - 🛡️ President, **OWASP NIE Student Chapter**. I’ve run hands-on Git, GitHub, and command-line workshops.
 - 🔨 I work on backend systems and applied AI, from freight quoting to tools that help developers review scanner findings.
 - 📫 Open to remote internships and collaborations.
