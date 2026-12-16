@@ -2,7 +2,9 @@
 
 # Aayush Kumar
 
-Backend engineering & applied AI · CSE (AI & ML), NIE Mysuru ’28
+I build backend systems for freight quoting, code review, and real-time sales tools.
+
+CSE (AI & ML) · NIE Mysuru ’28
 
 **[Visit my portfolio ↗](https://aayush-2724.vercel.app/)**
 
@@ -12,10 +14,12 @@ Backend engineering & applied AI · CSE (AI & ML), NIE Mysuru ’28
 
 ### Translog · From inbox to quote
 
-A freight quoting workflow that reads shipment emails, asks for missing details, and compares rates for an operator to approve. I reduced repeat dashboard data transfers and worked on revoking sessions when operators lose access.
+Translog turns freight emails into quotes an operator can review. If a request is missing shipment details, it drafts a follow-up before comparing rates.
+
+My recent work cut repeat data transfers on dashboard refreshes and closed a gap that let removed operators keep using an open session.
 
 <details>
-<summary>Watch the quote workflow</summary>
+<summary>Watch: shipment email to quote review</summary>
 
 <img src="assets/translog-workflow.svg" width="100%" alt="Illustrated Translog workflow: a freight email arrives, missing dimensions are flagged, rates are compared, and the quote waits for operator approval." />
 
@@ -23,10 +27,10 @@ A freight quoting workflow that reads shipment emails, asks for missing details,
 
 ### Argus · From scanner warning to evidence
 
-I’m building an AppSec auditor that checks scanner findings against the code and shows the evidence for each verdict. I’m using SastBench to evaluate it.
+I’m building Argus to help developers decide which scanner warnings are worth fixing. It checks each warning against the repository and records the code evidence behind its verdict. I’m using SastBench to measure how well it separates real findings from false alarms.
 
 <details>
-<summary>Watch a finding get reviewed</summary>
+<summary>Watch: scanner warning to verdict</summary>
 
 <img src="assets/argus-walkthrough.svg" width="100%" alt="Fictional Argus example: a scanner reports a missing timeout, the reviewer finds a timeout configured on the shared client, and the report marks the warning a false positive with evidence." />
 
@@ -34,10 +38,10 @@ I’m building an AppSec auditor that checks scanner findings against the code a
 
 ### Auralis · From sales question to a cited reply
 
-A real-time sales copilot that finds the relevant source and cites it in a suggested reply.
+Auralis helps sales reps answer questions mid-call. It pulls the relevant passage from the team’s reference material and cites that source in the suggested reply, so the rep can check it before answering.
 
 <details>
-<summary>Watch a reply take shape</summary>
+<summary>Watch: sales question to cited reply</summary>
 
 <img src="assets/auralis-walkthrough.svg" width="100%" alt="Fictional Auralis example: a sales rep gets a return question, Auralis finds the relevant example policy, and the suggested answer cites it." />
 
