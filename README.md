@@ -4,7 +4,9 @@
 
 Backend engineering & applied AI · CSE (AI & ML), NIE Mysuru ’28
 
-[Work](#featured-projects) · [Stack](#tech-stack) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/)
+**[Visit my portfolio ↗](https://aayush-2724.vercel.app/)**
+
+[Work](#featured-projects) · [Stack](#tech-stack) · [Achievements](#achievements)
 
 <a name="featured-project"></a>
 
