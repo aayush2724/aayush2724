@@ -3,6 +3,7 @@
 <p align="center">Backend engineering · Applied AI</p>
 
 <p align="center">
+  <a href="#achievements">Achievements</a> &nbsp;·&nbsp;
   <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
   <a href="https://aayush-2724.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/aayush-kumar-a0377124b/">LinkedIn</a> &nbsp;·&nbsp;
@@ -10,6 +11,23 @@
 </p>
 
 <img src="assets/banner.png" width="100%" alt="Pixel-art night desk setup banner" />
+
+## Achievements
+
+- **3rd place · ThinkRoot xVertex ’26, NIT Trichy.** Built LeadForge, a B2B lead discovery and enrichment tool.
+- **Grand finalist · Innovac.** Auralis reached the top 200 out of 8,700+ teams.
+- **President · OWASP NIE Student Chapter.** Led the chapter and ran hands-on workshops on Git, GitHub, and the command line.
+
+<details>
+<summary>More hackathon projects</summary>
+
+- **FactorySense AI** · HACKFINIX 2026
+- **RoadSoS** · National Road Safety Hackathon 2026
+- **Phantom Memory** · Samsung ennovateX AX Hackathon
+- **ProvenanceChain** · Blockchain hackathon
+- **Government scheme discovery** · DSU DEVHACK 3.0
+
+</details>
 
 ## Field Notes
 
@@ -28,7 +46,7 @@
 
 ### Also on the shelf
 
-- **Auralis** · Sales coaching with source citations. Innovac grand finalist, top 200 of 8,700+ teams.
+- **Auralis** · Sales coaching with source citations.
 - **DeskGuard** · A live library seat map with QR check-ins and expiring holds.
 - **Vetra** · Offline livestock monitoring. I led the ML work and built a 12.2 KB on-device model.
 
@@ -36,10 +54,10 @@
 <summary>Earlier projects</summary>
 
 - **Beatzy** · Audio analysis for track keys and chord progressions.
-- **LeadForge** · B2B lead enrichment. Third place at ThinkRoot xVertex ’26, NIT Trichy.
+- **LeadForge** · B2B lead enrichment.
 
 </details>
 
 ---
 
-I’m studying CSE (AI &amp; ML) at NIE, Mysuru, Class of 2028. I lead the OWASP NIE Student Chapter, where I’ve run hands-on Git, GitHub, and command-line workshops.
+I’m studying CSE (AI &amp; ML) at NIE, Mysuru, Class of 2028.
