@@ -1,74 +1,28 @@
 <img src="assets/banner.png" width="100%" alt="Pixel-art night desk setup banner" />
 
-<h1 align="center">Aayush Kumar</h1>
+# Aayush Kumar
 
-<img src="assets/signal-console.svg" width="100%" alt="Pixel-art terminal: Backend Engineering, Applied AI, Developer Tools" />
+Computer science (AI & ML) at NIE, Mysuru · Class of 2028  
+President, OWASP NIE Student Chapter
 
-<p align="center">
-  <a href="https://aayush-2724.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/aayush-kumar-a0377124b/">LinkedIn</a> ·
-  <a href="mailto:aayush2615@gmail.com">Email</a>
-</p>
+[Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
 
-I build software for workflows that have to work in practice: freight quotes, code review, and solar planning. I’m studying Computer Science & Engineering (AI & ML) at the National Institute of Engineering, Mysuru (Class of 2028), and lead the OWASP NIE Student Chapter.
+## In the works
 
+**Translog** · Air-freight quote operations. A shipment starts as an email. The desk extracts the details, flags what’s missing, and brings live rates to an operator for approval. My recent work cut duplicate dashboard data transfers and tightened session access.
 
-## Current work
+**Argus** · Application security research. I’m building a tool that checks static-analysis findings against source code and shows the evidence for each verdict. I’m testing the approach against SastBench before making claims about accuracy.
 
-<img src="assets/project-channels.svg" width="100%" alt="Animated project channels for Translog, Argus, UrjaSetu, and Auralis" />
+**UrjaSetu** · Rooftop solar planning for Indian households. I’m building the tariff engine first: what the bill charges per unit, what it charges regardless of usage, and how that changes the case for rooftop solar. The first end-to-end scope is Bengaluru.
 
-### Translog · Freight quote automation
-I work on a production system that turns inbound freight requests into quotes for an operator to review. My work spans email intake, quote validation, the operator dashboard, and production improvements to bandwidth usage and session security.
+**AlgoVision** · An interactive way to study algorithms. Draw a graph or supply an array, run an algorithm on it, then scrub backward through the steps. The visualizations are generated from the input, with operation counts and side-by-side comparisons.
 
-`Python` · `Redis` · `Playwright` · `Railway`
+## Also built
 
-### Argus · Evidence-backed application security
-I’m building a repository auditor that pairs static analysis with an AI reviewer. The reviewer checks scanner findings against source code and records the evidence behind each verdict. I’m using SastBench to measure precision, recall, and cost.
+- **Auralis** · A sales-coaching copilot with source citations. Innovac grand finalist, top 200 of 8,700+ teams.
+- **DeskGuard** · A live library seat map with QR check-ins and expiring holds.
+- **Vetra** · Livestock monitoring that works offline. I led the ML work and built a 12.2 KB on-device model.
+- **Beatzy** · Audio analysis for song keys and chord progressions.
+- **LeadForge** · B2B lead enrichment. Third place at ThinkRoot xVertex ’26, NIT Trichy.
 
-`Python` · `Static analysis` · `LLM evaluation`
-
-### UrjaSetu · Solar planning and electricity tariffs
-I’m building a tariff engine that models slab rates, fixed charges, and surcharges across Indian states. The goal is to make electricity bills and solar savings easier to compare.
-
-`Java` · `Spring Boot` · `PostgreSQL` · `Flyway`
-
-### Auralis · Real-time sales copilot
-Helps sales reps find grounded answers during calls, with citations they can check. Reached the Innovac national hackathon grand finale (**top 200 of 8,700+ teams**).
-
-`FastAPI` · `React` · `PostgreSQL` · `Redis` · `WebSockets`
-
-## More engineering projects
-
-- **AlgoVision:** Step-by-step visualizations for data structures and algorithms.
-- **DeskGuard:** Library seat booking with live occupancy and timed holds.
-- **Vetra:** Edge ML for animal health monitoring. I led the ML work and built a quantized model for on-device inference.
-
-<details>
-<summary><strong>Earlier projects and hackathons</strong></summary>
-
-- **Beatzy:** Music analysis for track keys and chord progressions.
-- **LeadForge:** B2B lead discovery and enrichment; placed **3rd at ThinkRoot xVertex ’26**, NIT Trichy.
-- **CertSentinel:** Machine learning for medical certificate fraud detection.
-- **CivicResolve:** A platform for reporting and managing civic issues.
-- **Brisq:** An AI operations platform for Shopify merchants.
-- **MindFlow:** A student wellness project with AI-assisted check-ins.
-- **Hackathons:** HACKFINIX (FactorySense AI), National Road Safety Hackathon (RoadSoS), Samsung ennovateX AX (Phantom Memory), ProvenanceChain, and DSU DEVHACK 3.0.
-
-</details>
-
-## Leadership & practice
-
-- **OWASP NIE:** Lead the student chapter and have run hands-on Git/GitHub and command-line workshops.
-- **Competitive programming:** I practice in C++, with a focus on graphs, dynamic programming, and data structures. [LeetCode profile](https://leetcode.com/aayush2724).
-
-## Toolkit
-
-- **Languages:** Python, Java, JavaScript, C++
-- **Backend & data:** FastAPI, Spring Boot, Node.js, PostgreSQL, Redis
-- **Frontend & delivery:** React, Docker, GitHub Actions, Railway
-
-## Get in touch
-
-<img src="assets/open-channel.svg" width="100%" alt="Gently moving neon audio bars" />
-
-Open to remote software engineering internships, freelance work, and collaborations. [Get in touch](mailto:aayush2615@gmail.com).
+At OWASP NIE I’ve led hands-on Git, GitHub, and command-line workshops.
