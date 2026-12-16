@@ -2,7 +2,7 @@
 
 <h1 align="center">Aayush Kumar</h1>
 
-<p align="center"><strong>Backend Engineering · Applied AI · Developer Tools</strong></p>
+<img src="assets/signal-console.svg" width="100%" alt="Pixel-art terminal: Backend Engineering, Applied AI, Developer Tools" />
 
 <p align="center">
   <a href="https://aayush-2724.vercel.app/">Portfolio</a> ·
@@ -13,6 +13,8 @@
 I’m a B.E. Computer Science & Engineering (AI & ML) student at the National Institute of Engineering, Mysuru (Class of 2028; CGPA: 9.3/10), and President of the OWASP NIE Student Chapter. I build APIs, real-time applications, and AI features, and I like working through how they’ll be tested and deployed.
 
 ## Selected work
+
+<img src="assets/project-channels.svg" width="100%" alt="Animated project channels for Auralis, Beatzy, LeadForge, and DeskGuard" />
 
 ### Auralis · Real-time AI sales copilot
 Helps sales reps find answers during conversations, with citations so they can check the source. Reached the Innovac national hackathon grand finale (**top 200 of 8,700+ teams**).
@@ -57,6 +59,8 @@ A library seat booking system with live occupancy and timed holds to prevent sea
 - **Backend & data:** FastAPI, Node.js, Express, PostgreSQL, Redis
 - **Frontend & delivery:** React, Vite, Docker, GitHub Actions
 
----
+## Get in touch
+
+<img src="assets/open-channel.svg" width="100%" alt="Gently moving neon audio bars" />
 
 Open to remote software engineering internships, freelance work, and collaborations. [Get in touch](mailto:aayush2615@gmail.com).

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 144" role="img" aria-label="Signal console: backend engineering, applied AI, developer tools">
+<title>Signal console: backend engineering, applied AI, developer tools</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1023"/><stop offset="1" stop-color="#1b1633"/></linearGradient>
+  <linearGradient id="rim"><stop stop-color="#22d3ee"/><stop offset="0.52" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#b9c3ff" opacity=".085"/></pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion: reduce) { .motion { display:none } }
+text { font-family:ui-monospace,monospace }
+</style>
+<rect x="1" y="1" width="718" height="142" rx="15" fill="url(#bg)" stroke="#3b365d"/>
+<rect x="2" y="2" width="716" height="140" rx="14" fill="url(#grid)"/>
+<path d="M19 2H701" stroke="url(#rim)" stroke-width="2"/>
+
+<circle cx="23" cy="22" r="3" fill="#f9a8d4"/><circle cx="35" cy="22" r="3" fill="#c4b5fd"/><circle cx="47" cy="22" r="3" fill="#67e8f9"/>
+<text x="62" y="27" fill="#a5b4d3" font-size="13" font-weight="400" letter-spacing="1.4">AAYUSH / SIGNAL CONSOLE</text>
+<path d="M18 40H702" stroke="#353652"/>
+<text x="24" y="76" fill="#f2f5ff" font-size="25" font-weight="700" letter-spacing="0">&gt; Backend Engineering</text>
+<text x="24" y="110" fill="#67e8f9" font-size="16" font-weight="400" letter-spacing="1">APPLIED AI  /  DEVELOPER TOOLS</text>
+<rect class="motion" x="455" y="63" width="7" height="20" fill="#67e8f9" opacity=".75"><animate attributeName="opacity" values=".75;.2;.75" dur="2.8s" repeatCount="indefinite"/></rect>
+<path d="M495 91H527L544 73H566L581 106H607L628 63H654L673 91H697" stroke="#343a63" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<path class="motion" d="M495 91H527L544 73H566L581 106H607L628 63H654L673 91H697" stroke="url(#rim)" stroke-width="3" stroke-dasharray="32 260" fill="none" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="32" to="-260" dur="4.6s" repeatCount="indefinite"/></path>
+<circle class="motion" cx="697" cy="91" r="5" fill="none" stroke="#67e8f9" opacity=".5"><animate attributeName="r" values="4;11;4" dur="3.6s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;.06;.6" dur="3.6s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="697" cy="91" r="3.5" fill="#67e8f9"/>
+
+</svg>
