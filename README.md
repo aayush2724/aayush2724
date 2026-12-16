@@ -103,13 +103,3 @@ Retrieves relevant material during a sales conversation and suggests a reply wit
 ### ⚡ GitHub Activity
 
 [Contributions](https://github.com/aayush2724?tab=overview) · [Repositories](https://github.com/aayush2724?tab=repositories)
-
-<details>
-<summary>Show the contribution snake</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aayush2724/aayush2724/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/aayush2724/aayush2724/output/github-snake.svg" alt="Animated contribution snake" width="100%" />
-</picture>
-
-</details>
