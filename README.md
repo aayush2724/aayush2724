@@ -7,6 +7,12 @@ President, OWASP NIE Student Chapter
 
 [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
 
+## Field Notes
+
+<img src="assets/field-notes-preview.svg" width="100%" alt="Animated filmstrip: a walking character passes the Translog freight desk, Argus audit room, UrjaSetu rooftop, and AlgoVision classroom." />
+
+A short cut of the full scroll-driven portfolio, adapted to play inline on GitHub.
+
 ## In the works
 
 **Translog** · Air-freight quote operations. A shipment starts as an email. The desk extracts the details, flags what’s missing, and brings live rates to an operator for approval. My recent work cut duplicate dashboard data transfers and tightened session access.
