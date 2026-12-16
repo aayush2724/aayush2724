@@ -15,7 +15,7 @@
 ## Achievements
 
 - **3rd place · ThinkRoot xVertex ’26, NIT Trichy.** Built LeadForge, a B2B lead discovery and enrichment tool.
-- **Grand finalist · Innovac.** Auralis reached the top 200 out of 8,700+ teams.
+- **Grand finalist · Innovahac.** Auralis reached the top 200 out of 8,700+ teams.
 - **President · OWASP NIE Student Chapter.** Led the chapter and ran hands-on workshops on Git, GitHub, and the command line.
 
 <details>
