@@ -6,7 +6,7 @@ I work on backend systems, applied AI, and tools that make hard things easier to
 
 **NIE, Mysuru ’28** · CSE (AI & ML) · OWASP NIE Student Chapter President
 
-[Translog](#translog--from-inbox-to-quote) · [Argus](#argus--from-scanner-warning-to-evidence) · [Auralis](#auralis--from-sales-question-to-a-cited-reply) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
+[Translog](#translog--from-inbox-to-quote) · [Argus](#argus--from-scanner-warning-to-evidence) · [Auralis](#auralis--from-sales-question-to-a-cited-reply) · [Tech stack](#tech-stack) · [Achievements](#achievements) · [Portfolio](https://aayush-2724.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-a0377124b/) · [Email](mailto:aayush2615@gmail.com)
 
 <a name="featured-project"></a>
 
@@ -39,6 +39,14 @@ Auralis is a real-time sales copilot that retrieves relevant material and gives 
 I’m starting with the electricity bill: tariff slabs, fixed charges, and utility rules. Bengaluru is the first end-to-end case for the rooftop solar planner.
 
 **Also built:** DeskGuard, a library seat map with QR check-ins and expiring holds; Vetra, where I led ML work and built a **12.2 KB** on-device model; and Beatzy, for track key and chord analysis.
+
+## Tech stack
+
+- **Backend:** Python, FastAPI, Node.js, Express, Java, Spring Boot
+- **Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS
+- **Data & real-time:** PostgreSQL, Redis, WebSockets
+- **Applied AI:** LLM APIs, retrieval-augmented generation (RAG), FAISS
+- **Infrastructure & testing:** Docker, Linux, GitHub Actions, pytest, Playwright, Railway, Vercel
 
 ## Achievements
 
