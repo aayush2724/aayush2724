@@ -95,21 +95,36 @@ Retrieves relevant material during a sales conversation and suggests a reply wit
 
 ### 💻 Tech Stack
 
-**Backend**
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,java,spring&amp;theme=dark" height="30" alt="Python, FastAPI, Node.js, Java, Spring Boot" />
+<img src="https://skillicons.dev/icons?i=py,cpp,java,js,ts,bash&amp;theme=dark" height="30" alt="Python, C++, Java, JavaScript, TypeScript, Bash" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts&amp;theme=dark" height="30" alt="React, Next.js, TypeScript" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&amp;theme=dark" height="30" alt="React, Next.js, Tailwind CSS, Vite, Three.js" />
 
-**Data**
+**Backend & data**
 
-<img src="https://skillicons.dev/icons?i=postgres,redis&amp;theme=dark" height="30" alt="PostgreSQL, Redis" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,spring,postgres,redis&amp;theme=dark" height="30" alt="FastAPI, Node.js, Express, Spring Boot, PostgreSQL, Redis" />
 
-**DevOps**
+**AI & ML**
 
-<img src="https://skillicons.dev/icons?i=git,githubactions,docker,linux,vercel&amp;theme=dark" height="30" alt="Git, GitHub Actions, Docker, Linux, Vercel" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&amp;theme=dark" height="30" alt="PyTorch, TensorFlow Lite, OpenCV" />
+
+**DevOps & tooling**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,git,githubactions,aws,vercel&amp;theme=dark" height="30" alt="Docker, Linux, Git, GitHub Actions, AWS, Vercel" />
+
+<details>
+<summary>Full toolkit</summary>
+
+- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL, Bash, DSA, OOP, system design.
+- **Frontend:** React, Next.js, Tailwind CSS, Framer Motion, Three.js, GSAP, Vite, Pyodide / WebAssembly, responsive design.
+- **Backend & data:** FastAPI, Flask, Node.js, Express, Bun, Spring Boot, REST APIs, WebSockets, Server-Sent Events, PostgreSQL, Redis, MongoDB, MySQL, RQ, Drizzle, Prisma, JWT, OAuth 2.0.
+- **AI & ML:** LLMs, RAG, LangChain, LangGraph, agentic AI, embeddings, FAISS, vector search, Hugging Face Transformers, zero-shot NLI, prompt engineering, LLM evals, Groq / Gemini / OpenRouter APIs, PyTorch, TensorFlow Lite, OpenCV.
+- **DevOps & tooling:** Docker, Linux, Nginx, Git, GitHub Actions, CI/CD, pytest, Playwright, AWS, Railway, Render, Vercel, Firebase, Sanity CMS, Postman.
+
+</details>
 
 ### ⚡ GitHub Activity
 
